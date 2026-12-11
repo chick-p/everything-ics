@@ -19,8 +19,8 @@ importers:
         specifier: ^1.11.0
         version: 1.11.0(@types/node@26.6.11)(vitest@5.1.2(@types/node@26.6.11)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)))
       '@cloudflare/workers-types':
-        specifier: ^5.20261124.2
-        version: 5.20261202.1
+        specifier: ^5.20261207.1
+        version: 5.20261207.1
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0)
@@ -110,9 +110,6 @@ packages:
     engines: {node: '>=16'}
     cpu: [x64]
     os: [win32]
-
-  '@cloudflare/workers-types@5.20261202.1':
-    resolution: {integrity: sha512-bFux97sAXO2i2mECH8YoFmL2b4TH3+wDXL/4NWUNzLIKZr7SAVmcGUUHeuzPuZ1h9GiBxpQgguXuvFCJ2HvI6w==}
 
   '@cloudflare/workers-types@5.20261207.1':
     resolution: {integrity: sha512-VTDKl/dJDuNCBNEu95D1CPEV+y69Ak3lFw2xdgVyv29zHjGPYJrPbVN0fKqtPx6rUUjOhWVcOOZhN9ieixLq3Q==}
@@ -1739,8 +1736,6 @@ snapshots:
 
   '@cloudflare/workerd-windows-64@1.20261207.1':
     optional: true
-
-  '@cloudflare/workers-types@5.20261202.1': {}
 
   '@cloudflare/workers-types@5.20261207.1': {}
 
