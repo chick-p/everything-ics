@@ -3,9 +3,12 @@
   "version": "0.4.0",
   "packageManager": "pnpm@11.9.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy --minify",
+    "dev": "cf dev",
+    "build": "cf build",
+    "deploy": "cf deploy",
+    "cf-typegen": "cf workers types",
     "test": "vitest run",
     "lint": "run-p lint:*",
     "lint:prettier": "prettier --check .",
@@ -17,13 +20,13 @@
     "fix:stylelint": "pnpm run lint:stylelint -- --fix"
   },
   "dependencies": {
-    "@hono/cloudflare-workers": "^1.0.1",
     "hono": "^4.13.21"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.3",
     "@cloudflare/vitest-plugin": "^1.11.0",
-    "@cloudflare/workers-types": "^5.20261207.1",
     "@eslint/js": "^10.0.1",
+    "cf": "^1.1.0",
     "esbuild": "^0.28.2",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.2.0",
@@ -32,7 +35,7 @@
     "stylelint": "^18.1.0",
     "stylelint-config-standard": "^41.1.0",
     "typescript-eslint": "8.75.0",
-    "vitest": "^5.1.1",
-    "wrangler": "^4.172.0"
+    "vite": "^8.4.1",
+    "vitest": "^5.1.1"
   }
 }

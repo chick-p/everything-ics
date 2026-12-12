@@ -1,8 +1,6 @@
 import { Hono } from "hono";
 import { getCookie, setCookie } from "hono/cookie";
-import { serveStatic } from "@hono/cloudflare-workers";
 import { HTTPException } from "hono/http-exception";
-import manifest from "__STATIC_CONTENT_MANIFEST";
 
 import { Home } from "./pages/home";
 import { Edit } from "./pages/edit";
@@ -17,7 +15,6 @@ import {
 import { isValidPeriod } from "./date";
 
 const app = new Hono();
-app.get("/static/*", serveStatic({ root: "./", manifest }));
 
 const appName = "everything-ics";
 const cookieNameForError = `_${appName}_flash_error`;
