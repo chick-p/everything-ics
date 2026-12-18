@@ -13,11 +13,11 @@
     "test": "vitest run",
     "lint": "run-p lint:*",
     "lint:prettier": "prettier --check .",
-    "lint:eslint": "eslint \"./src/**/*.ts\"",
+    "lint:oxlint": "oxlint src",
     "lint:stylelint": "stylelint public/**/*.css --ignore-path .stylelintignore",
     "fix": "run-s fix:*",
     "fix:prettier": "prettier -w .",
-    "fix:eslint": "pnpm run lint:eslint --fix",
+    "fix:oxlint": "pnpm run lint:oxlint --fix",
     "fix:stylelint": "pnpm run lint:stylelint -- --fix"
   },
   "dependencies": {
@@ -26,17 +26,14 @@
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.3",
     "@cloudflare/vitest-plugin": "^1.11.3",
-    "@eslint/js": "^10.0.1",
     "cf": "^1.1.0",
     "esbuild": "^0.28.2",
-    "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.2.0",
     "npm-run-all2": "^9.1.0",
+    "oxlint": "^1.98.0",
     "prettier": "^3.10.3",
     "stylelint": "^18.1.0",
     "stylelint-config-standard": "^41.1.0",
     "typescript": "~6.0.3",
-    "typescript-eslint": "8.76.0",
     "vite": "^8.4.4",
     "vitest": "^5.1.1"
   }
