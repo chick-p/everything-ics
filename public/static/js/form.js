@@ -1,13 +1,10 @@
-/* eslint-disable no-undef */
 {
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   window.addEventListener("DOMContentLoaded", (_) => {
     const startOfToday = new Date().setUTCHours(0, 0, 0, 0);
 
     const registerToggleMultipleDate = () => {
       // toggle to display To date
       const multipleDateElement = document.querySelector("#multiple-dates");
-      // eslint-disable-next-line @typescript-eslint/no-unused-vars
       multipleDateElement.addEventListener("change", (_e) => {
         const dateToElement = document.querySelector(".c-date-to");
         const labelForDateFromElement = document.querySelector(
