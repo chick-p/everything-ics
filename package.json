@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.3",
-    "@cloudflare/vitest-plugin": "^1.11.0",
+    "@cloudflare/vitest-plugin": "^1.11.3",
     "@eslint/js": "^10.0.1",
     "cf": "^1.1.0",
     "esbuild": "^0.28.2",
